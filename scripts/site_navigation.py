@@ -3,7 +3,7 @@
 import re
 
 
-REPOSITORY = "https://github.com/aodesky/abelian-cubics"
+REPOSITORY = "https://github.com/aodesky/abelian-cubics-root-height"
 ARXIV = "https://arxiv.org/abs/2310.17831"
 
 

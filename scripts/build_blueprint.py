@@ -24,8 +24,8 @@ ROOT = Path(__file__).resolve().parent.parent
 BLUEPRINT = ROOT / "blueprint"
 SOURCE = BLUEPRINT / "src"
 LEAN = ROOT / "formalization"
-DOC_BASE = "https://aodesky.github.io/abelian-cubics/blueprint/lean"
-REPOSITORY = "https://github.com/aodesky/abelian-cubics"
+DOC_BASE = "https://aodesky.github.io/abelian-cubics-root-height/blueprint/lean"
+REPOSITORY = "https://github.com/aodesky/abelian-cubics-root-height"
 # The Lean sources the blueprint links into.
 SOURCES = ["formalization/Cubic", "formalization/Cubic.lean",
            "formalization/CubicTargets", "formalization/CubicTargets.lean"]

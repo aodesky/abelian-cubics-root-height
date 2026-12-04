@@ -2,8 +2,8 @@
 
 Lean formalization of the paper by Shubhrajit Bhattacharya and Andrew O’Desky.
 
-[Project website](https://aodesky.github.io/abelian-cubics/) ·
-[Blueprint](https://aodesky.github.io/abelian-cubics/blueprint/) ·
+[Project website](https://aodesky.github.io/abelian-cubics-root-height/) ·
+[Blueprint](https://aodesky.github.io/abelian-cubics-root-height/blueprint/) ·
 [Paper on arXiv](https://arxiv.org/abs/2310.17831)
 
 The formalization follows the authors’ December 2026 revision, including the
