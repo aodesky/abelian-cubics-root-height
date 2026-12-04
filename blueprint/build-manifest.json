@@ -11,7 +11,7 @@
   "source_sha256": "ecbc6445f0863746d6b45519ecbba0ef009b80b7e196d8c6b73a256e83b31480",
   "blueprint_inputs_sha256": {
     "blueprint/src/content.tex": "ecbc6445f0863746d6b45519ecbba0ef009b80b7e196d8c6b73a256e83b31480",
-    "blueprint/src/introduction.tex": "63bf7ebda3150722d7cea5ad23405efc0f5400d470875689a0764877ac784821",
+    "blueprint/src/introduction.tex": "fe0b066bbbac2af9325f6fb264327498ad4a8c6c6cdd60999fa253eef1ca246f",
     "blueprint/src/web.tex": "f5a826419b89c40b4d3d9a55b6b772019f6a5253ebbb04e64fa21c164df1dd52",
     "blueprint/src/references.tex": "123fcb8c15f2ac164b5ce290033a92c212a8e2b68b4ff44bd14fbbde03233ccf",
     "blueprint/src/contexts.json": "3219bc87690733c7d5fdc4b1e8c52aa3c3497c64ef53c89d710678f7abd3e9af",

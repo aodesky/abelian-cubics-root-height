@@ -13,7 +13,7 @@ def project_navigation(prefix="../", current=""):
         return f'<img src="{prefix}assets/{name}.svg" class="nav-icon" width="14" height="14" alt="" aria-hidden="true">'
 
     links = (
-        ("home", prefix, 'Abelian<span class="nav-long"> cubics</span>'),
+        ("home", prefix, 'Abelian cubics<span class="nav-long"> by root height</span>'),
         ("blueprint", prefix + "blueprint/", "Blueprint"),
         ("github", REPOSITORY, f'{icon("github")}<span class="nav-label">GitHub</span>'),
         ("arxiv", ARXIV, f'{icon("arxiv")}<span class="nav-label">arXiv</span>'),

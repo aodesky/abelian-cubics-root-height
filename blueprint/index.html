@@ -44,7 +44,7 @@
 
 <body class="has-contents">
 <nav class="project-links" aria-label="Project navigation">
-  <a href="../" class="project-name">Abelian<span class="nav-long"> cubics</span></a>
+  <a href="../" class="project-name">Abelian cubics<span class="nav-long"> by root height</span></a>
   <a href="../blueprint/" aria-current="page">Blueprint</a>
   <a href="https://github.com/aodesky/abelian-cubics-root-height" aria-label="GitHub" title="GitHub"><img src="../assets/github.svg" class="nav-icon" width="14" height="14" alt="" aria-hidden="true"><span class="nav-label">GitHub</span></a>
   <a href="https://arxiv.org/abs/2310.17831" aria-label="arXiv" title="arXiv"><img src="../assets/arxiv.svg" class="nav-icon" width="14" height="14" alt="" aria-hidden="true"><span class="nav-label">arXiv</span></a>
@@ -106,7 +106,7 @@
 <span class="author">Shubhrajit Bhattacharya and Andrew O’Desky</span>
 </p>
 </div>
-<p>This blueprint accompanies the Lean formalization of <em>Counting monic abelian cubics by root height</em>, by Shubhrajit Bhattacharya and Andrew O’Desky. It follows our December 2026 revision, which extends the trace-one results of <a href ="https://arxiv.org/abs/2310.17831">earlier arXiv versions</a> to arbitrary trace. </p>
+<p>This blueprint accompanies the Lean formalization of <em>Counting monic abelian cubics by root height</em>, by Shubhrajit Bhattacharya and Andrew O’Desky. It follows our December 2026 revision, which extends the trace-one results of the <a href ="https://arxiv.org/abs/2310.17831">earlier arXiv version</a> to arbitrary trace. </p>
 <p>The paper’s labelled statements appear below. Each has links to its Lean statement and proof, followed by a short explanation of the argument. The numbering here is local to the blueprint; the TeX labels retained in the source identify the corresponding results in the paper. </p>
 <p>Our proof uses Poisson summation and the critical-line mean-square estimate of Chandrasekharan and Narasimhan. Both are explicit hypotheses in Lean. Two more literature results are assumed, each only by one side result, and none of the main theorems uses them. Santens’s integral-point theorem is used in the chapter comparing with Santens, which checks that it gives the same leading term as our integral-point count. Kühleitner and Nowak’s count of ideals with cube norm is used in the introduction’s remark on a shorter proof of the integral-point and trace-one counts. Their exact statements are in the last chapter. </p>
 <p>For the strip estimate, Lean uses the residue theorem in place of Titchmarsh’s result. For the coefficient sum, it uses Perron’s formula and contour shifting in place of Alberts’s theorem. We describe these arguments at the corresponding places. For the moduli theorem, we formalize the rational-point correspondence used in counting; the assertion over general bases is not formalized. </p>

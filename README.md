@@ -7,7 +7,7 @@ Lean formalization of the paper by Shubhrajit Bhattacharya and Andrew O’Desky.
 [Paper on arXiv](https://arxiv.org/abs/2310.17831)
 
 The formalization follows the authors’ December 2026 revision, including the
-count of monic cyclic cubics of arbitrary trace. Earlier arXiv versions have the
+count of monic cyclic cubics of arbitrary trace. The earlier arXiv version has the
 title *On monic abelian trace-one cubic polynomials*.
 
 The blueprint contains the current labelled statements, short proof notes,
