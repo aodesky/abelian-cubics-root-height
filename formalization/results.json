@@ -111,7 +111,7 @@
         "Cubic.Counting.ExactFormula.card_cyclic",
         "Cubic.Counting.ExactFormula.aE_cube"
       ],
-      "statement": "\\begin{theorem}\\label{thm:exactFormula} For $m\\geq1$ let $a_E(m)$ denote the number of ideals of norm $m$ in the ring of integers $\\mcO_E$ of $E$. If $t^3-t^2+at+b\\in\\ZZ[t]$ has Galois group $C_3$, then $a\\leq0$. Fix $a \\in \\ZZ_{\\leq 0}$ and put $n=1-3a$. The number of polynomials of the form $t^3 -t^2 + at + b \\in \\ZZ[t]$ with Galois group $C_3$ is equal to $\\tfrac{1}{2}\\big(a_E(n^3)-a_E(n)\\big)$. \\end{theorem}",
+      "statement": "\\begin{theorem}\\label{thm:exactFormula} Let $a_E(m)$ denote the number of ideals of norm $m$ in the ring of integers $\\mcO_E$ of $E$. If $t^3-t^2+at+b\\in\\ZZ[t]$ has Galois group $C_3$, then $a\\leq0$, so fix $a \\in \\ZZ_{\\leq 0}$ and put $n=1-3a$. The number of monic irreducible cubics $t^3 -t^2 + at + b \\in \\ZZ[t]$ with Galois group $C_3$ is equal to $\\tfrac{1}{2}\\big(a_E(n^3)-a_E(n)\\big)$. \\end{theorem}",
       "proof_file": "Cubic/Counting/ExactFormula.lean",
       "supporting_declarations": [
         "Cubic.Counting.AsymptoticPolynomialCount.exists_point",

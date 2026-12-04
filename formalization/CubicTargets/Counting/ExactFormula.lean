@@ -6,10 +6,13 @@ import Mathlib.RingTheory.Ideal.Norm.AbsNorm
 /-!
 # `thm:exactFormula`
 
-"For `m ≥ 1` let `a_E(m)` denote the number of ideals of norm `m` in the ring of integers
-`𝓞_E` of `E`. If `t³−t²+at+b ∈ ℤ[t]` has Galois group `C₃`, then `a ≤ 0`. Fix
-`a ∈ ℤ_{≤0}` and put `n = 1−3a`. The number of polynomials of the form `t³−t²+at+b ∈ ℤ[t]`
-with Galois group `C₃` is equal to `(a_E(n³) − a_E(n))/2`."
+"Let `a_E(m)` denote the number of ideals of norm `m` in the ring of integers `𝓞_E` of
+`E`. If `t³−t²+at+b ∈ ℤ[t]` has Galois group `C₃`, then `a ≤ 0`, so fix `a ∈ ℤ_{≤0}` and
+put `n = 1−3a`. The number of monic irreducible cubics `t³−t²+at+b ∈ ℤ[t]` with Galois
+group `C₃` is equal to `(a_E(n³) − a_E(n))/2`."
+
+* "Irreducible" needs no separate hypothesis: a cubic whose Galois group has order 3 is
+  irreducible. `a_E` is only used at `n` and `n³`, which are at least 1.
 
 * `E = ℚ(ζ₃)` is Mathlib's `CyclotomicField 3 ℚ`, and `a_E(m)` counts ideals of
   `𝓞 E` of absolute norm `m`.

@@ -1,4 +1,4 @@
-# On monic abelian cubic polynomials
+# Counting monic abelian cubics by root height
 
 Lean formalization of the paper by Shubhrajit Bhattacharya and Andrew O’Desky.
 
@@ -6,9 +6,9 @@ Lean formalization of the paper by Shubhrajit Bhattacharya and Andrew O’Desky.
 [Blueprint](https://aodesky.github.io/abelian-cubics/blueprint/) ·
 [Paper on arXiv](https://arxiv.org/abs/2310.17831)
 
-The formalization follows the authors’ November 2026 revision, including the
-count of monic cyclic cubics of arbitrary trace. The arXiv version has the
-older title *On monic abelian trace-one cubic polynomials*.
+The formalization follows the authors’ December 2026 revision, including the
+count of monic cyclic cubics of arbitrary trace. Earlier arXiv versions have the
+title *On monic abelian trace-one cubic polynomials*.
 
 The blueprint contains the current labelled statements, short proof notes,
 links to Lean declarations, and a dependency graph extracted from the proofs.
@@ -16,7 +16,10 @@ Selected shared supporting lemmas are included to show how the proofs connect.
 See [CORRESPONDENCE.md](CORRESPONDENCE.md) for the proofs that differ from the
 paper, the rational-point scope of the moduli theorem, and the explicit
 literature inputs. The main counting proofs assume Poisson summation and the
-Chandrasekharan–Narasimhan critical-line mean-square bound.
+Chandrasekharan–Narasimhan critical-line mean-square bound. Two side results
+assume more: the comparison with Santens’s theorem in Appendix B assumes
+Santens, Theorem 8.7, and the shorter count in the introduction’s remark assumes
+Kühleitner–Nowak, Corollary 2. None of the main theorems uses these two.
 
 ## Build and check
 

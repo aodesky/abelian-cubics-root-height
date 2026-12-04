@@ -1,8 +1,8 @@
 # Correspondence with the paper
 
-This release follows the authors’ revision of *On monic abelian cubic
-polynomials* dated 5 November 2026. The arXiv version has an older title and
-does not include all the results of this revision. `formalization/results.json`
+This release follows the authors’ revision of *Counting monic abelian cubics
+by root height* dated 4 December 2026. Earlier arXiv versions have an older
+title and do not include all the results of this revision. `formalization/results.json`
 maps the manuscript’s TeX labels to Lean statements and proof files.
 `blueprint/paper-statements.tex` contains the corresponding statement extracts;
 it is not the full manuscript.
