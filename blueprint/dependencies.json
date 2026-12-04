@@ -138,6 +138,7 @@
     "helper:polynomialFibres",
     "prop:canonicalHeight"
   ],
+  "rem:kummerIsogeny": [],
   "eqn:integralityConditionsUsingCyclo": [
     "helper:integralCoefficients"
   ],

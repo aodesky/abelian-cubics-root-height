@@ -1,5 +1,5 @@
 {
-  "lean_sources_digest": "b81cb234dacc83bd9c1121946bdd082cd414c9c3eceb78a036a1661ab216b539",
+  "lean_sources_digest": "86aeb4d3153e4a5f582653f7ca33b5251cf302cb4c7a8204481f56193835c8da",
   "roots": {
     "thm:generalMonicCount": "Cubic.Counting.GeneralMonicCount.thm:generalMonicCount",
     "thm:asymptoticPolynomialCount": "Cubic.Counting.AsymptoticPolynomialCount.thm:asymptoticPolynomialCount",
@@ -28,6 +28,7 @@
     "lemma:rootVsToric": "Cubic.ToricHeights.lemma:rootVsToric",
     "eqn:isoCocharLattices": "Cubic.QuadraticCorrespondence.IsoCocharLattices.eqn:isoCocharLattices",
     "prop:cyclotomicParametrization": "Cubic.QuadraticCorrespondence.CyclotomicParametrizationAssembly.prop:cyclotomicParametrization",
+    "rem:kummerIsogeny": "Cubic.QuadraticCorrespondence.KummerIsogeny.rem:kummerIsogeny",
     "eqn:integralityConditionsUsingCyclo": "Cubic.QuadraticCorrespondence.IntegralityConditions.eqn:integralityConditionsUsingCyclo",
     "thm:heightZetaFunctionFormula2": "Cubic.PoissonSummation.thm:heightZetaFunctionFormula2",
     "prop:localIntegrality": "Cubic.PoissonSummation.LocalIntegrality.prop:localIntegrality",
@@ -830,6 +831,7 @@
         "Cubic.ToricHeights.CanonicalHeight.prop:canonicalHeight"
       ]
     },
+    "rem:kummerIsogeny": {},
     "eqn:integralityConditionsUsingCyclo": {
       "helper:integralCoefficients": [
         "Cubic.QuadraticCorrespondence.IntegralityConditions.eqn:integralityConditionsUsingCyclo",

@@ -150,6 +150,11 @@
     "chapter_title": "The Eisenstein parametrization"
   },
   {
+    "label": "rem:kummerIsogeny",
+    "chapter": "quadratic",
+    "chapter_title": "The Eisenstein parametrization"
+  },
+  {
     "label": "thm:heightZetaFunctionFormula2",
     "chapter": "poisson",
     "chapter_title": "Poisson summation"

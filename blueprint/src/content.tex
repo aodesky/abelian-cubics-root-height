@@ -38,7 +38,7 @@ The Dedekind zeta function $\xi$ is meromorphic near $s=1$ with a simple pole th
 
 
 
- For every $\varepsilon>0$, as $H\to\infty$, the number of monic integral cubic polynomials with Galois group $C_3$ and root height at most $H$ is \[ H^3P(\log H)+O_\varepsilon(H^{2+\varepsilon}), \] where \begin{equation*} P(X)=\frac{220\alpha}{243} \biggl(X+\mu-\frac{\zeta'(2)}{\zeta(2)}+ \beta +\log2-\frac{5}{88}\log3 +\frac{\pi\sqrt3}{10}-\frac{17}{15}\biggr) -\frac{20\pi\sqrt3}{81}. \end{equation*} 
+ For every $\varepsilon>0$, as $H\to\infty$, the number of monic integral irreducible cubic polynomials with Galois group $C_3$ and root height at most $H$ is \[ H^3P(\log H)+O_\varepsilon(H^{2+\varepsilon}), \] where \begin{equation*} P(X)=\frac{220\alpha}{243} \biggl(X+\mu-\frac{\zeta'(2)}{\zeta(2)}+ \beta +\log2-\frac{5}{88}\log3 +\frac{\pi\sqrt3}{10}-\frac{17}{15}\biggr) -\frac{20\pi\sqrt3}{81}. \end{equation*} 
 
 \end{theorem}
 
@@ -64,7 +64,7 @@ The proof assumes Poisson summation (Equation~\ref{eqn:poissonae}) and the Chand
 
 
 
- For every $\varepsilon>0$, as $H\to\infty$, the number of monic integral trace-one cubic polynomials with Galois group $C_3$ and root height at most $H$ is \[ H^2P_1(\log H)+O_\varepsilon(H^{1+\varepsilon}) \] where \begin{equation*} P_1(X)=\frac\alpha3 \biggl(X+\mu-\frac{\zeta'(2)}{\zeta(2)} + \beta +\frac78\log3-\frac12\biggr) -\frac{\pi}{3\sqrt3}. \end{equation*} 
+ For every $\varepsilon>0$, as $H\to\infty$, the number of monic integral irreducible trace-one cubic polynomials with Galois group $C_3$ and root height at most $H$ is \[ H^2P_1(\log H)+O_\varepsilon(H^{1+\varepsilon}) \] where \begin{equation*} P_1(X)=\frac\alpha3 \biggl(X+\mu-\frac{\zeta'(2)}{\zeta(2)} + \beta +\frac78\log3-\frac12\biggr) -\frac{\pi}{3\sqrt3}. \end{equation*} 
 
 \end{theorem}
 
@@ -216,7 +216,7 @@ The proof assumes Poisson summation (Equation~\ref{eqn:poissonae}) and the Chand
 
 
 
- We prompted GPT-$6.1$ with the contents of an earlier version of this paper and asked it to identify the Dirichlet series in Theorem~\ref{thm:heightZetaFunctionFormula}. Using our Eisenstein parametrization (\S\ref{sec:quadraticParametrization}) it proved that \[ \sum_{P \in (\SSS\setminus\DDD_0)(\ZZ)} H(P)^{-s} = \sum_{\substack{0\ne J\subseteq\mcO_E\\ J+3\mcO_E=\mcO_E\\ \mathrm N J\text{ a cube}}} N^E_\QQ(J)^{-s/6} \] where $J \subset \mcO_E$ runs over integral nonzero ideals. It also found a result in the literature \cite{kuehleitnerNowak2004} that we previously missed. After translating the $C_3$-polynomial counting problem into an integral Diophantine problem on $S^{(-3)}$ (explained in the next section), K\"uhleitner--Nowak's~\cite[Corollary~2]{kuehleitnerNowak2004} can be used to obtain an shorter proof of Corollary~\ref{cor:integralPointCount} and Theorem~\ref{thm:asymptoticPolynomialCount} without using the toric method, and with an error term $O\bigl(H(\log H)^3(\log\log H)^2\bigr)$. We did not incorporate this argument as the toric approach has the merit of generalizing readily to other abelian groups where there is no analogue of \cite{kuehleitnerNowak2004}. 
+ We prompted GPT-$6.1$ with the contents of an earlier version of this paper and asked it to identify the Dirichlet series in Theorem~\ref{thm:heightZetaFunctionFormula}. Using our Eisenstein parametrization (\S\ref{sec:quadraticParametrization}) it proved that \[ \sum_{P \in (\SSS\setminus\DDD_0)(\ZZ)} H(P)^{-s} = \sum_{\substack{0\ne J\subseteq\mcO_E\\ J+3\mcO_E=\mcO_E\\ \mathrm N J\text{ a cube}}} N^E_\QQ(J)^{-s/6} \] where $J \subset \mcO_E$ runs over integral nonzero ideals. It also found a result in the literature \cite{kuehleitnerNowak2004} that we previously missed. After translating the $C_3$-polynomial counting problem into an integral Diophantine problem on $S^{(-3)}$ (explained in the next section), K\"uhleitner--Nowak's~\cite[Corollary~2]{kuehleitnerNowak2004} can be used to obtain a shorter proof of Corollary~\ref{cor:integralPointCount} and Theorem~\ref{thm:asymptoticPolynomialCount} without using the toric method, and with an error term $O\bigl(H(\log H)^3(\log\log H)^2\bigr)$. We did not incorporate this argument as the toric approach has the merit of generalizing readily to other abelian groups where there is no analogue of \cite{kuehleitnerNowak2004}. 
 
 \end{remarknode}
 
@@ -739,6 +739,28 @@ Let $u+v\zeta\in E^\times$ correspond, as in Proposition~\ref{prop:cyclotomicPar
 \uses{helper:integralCoefficients}
 
 By Proposition~\ref{prop:cyclotomicParametrization}, $a=(1-N)/3$ and $b=(N(3-T)-1)/27$, where $N=(u+v\zeta)(u+v\zeta^2)=u^2+v^2-uv$ and $T=2u-v$. So $a\in\ZZ$ exactly when $N\in1+3\ZZ$, and $b\in\ZZ$ exactly when $N(3-2u+v)\in1+27\ZZ$ (Supporting lemma~\ref{helper:integralCoefficients}).
+
+\end{proof}
+
+\begin{remarknode}[The isogeny of the introduction]
+
+\label{rem:kummerIsogeny}
+
+\lean{CubicTargets.QuadraticCorrespondence.KummerIsogeny.Claim, Cubic.QuadraticCorrespondence.KummerIsogeny.«rem:kummerIsogeny»}
+
+\leanok
+
+
+
+ Write $\iota\colon T\to\mathcal G_1$ for the isomorphism of the proof. It corresponds to the isogeny $\varphi\colon R^E_\QQ\GG_m\to R^E_\QQ\GG_m$, $z\mapsto z^2\,\overline z^{-1}$ of the introduction, and the fibers of $\varphi$ give a second proof of the formula for $f$. The splitting $\QQ[C_3]\cong\QQ\times E$, $\sigma\mapsto(1,\zeta)$, identifies $\mathcal G_1$ with $R^E_\QQ\GG_m$ through $h\mapsto\chi_1(h)$, and $C_3$ with $\{1,\zeta,\zeta^2\}$. Over $E$, a point $z\in E^\times$ has coordinates $(\chi_1,\chi_2)=(z,\overline z)$, and $\iota^*$ sends $\chi_1$ and $\chi_2$ to $\chi^{a'}=\chi_1^2\chi_2^{-1}$ and $\chi^{b'}=\chi_2^2\chi_1^{-1}$. Hence $\iota\circ\pi=\varphi$, where $\pi\colon\mathcal G_1\to T$ is the quotient morphism. In particular $\ker\varphi=\ker\pi=C_3$, and for $\alpha\in E^\times$ the fiber $\varphi^{-1}(\alpha)=\pi^{-1}(\iota^{-1}(\alpha))$ consists of three geometric points, permuted simply transitively by $C_3$. Let $\alpha$ have norm $N$, let $h$ be a point of $\varphi^{-1}(\alpha)$, and let $(r_1,r_2)=(\chi_1(h),\chi_2(h))$. Then $r_1^2r_2^{-1}=\alpha$ and $r_2^2r_1^{-1}=\overline\alpha$, so \[ r_1r_2=N,\qquad r_1^3=N\alpha,\qquad r_2^3=N\overline\alpha. \] Since $\chi_0(h)=1$ and $v_0',v_1',v_2'$ are orthogonal idempotents with sum $1$, we have \[ h=v_0'+r_1v_1'+r_2v_2'=\sum_{j=0}^2\tfrac13\bigl(1+\zeta^{-j}r_1+\zeta^{j}r_2\bigr)\,\sigma^j. \] The functions $e_1,e_2,e_3$ are the elementary symmetric functions of these coefficients, and by the proof of Proposition~\ref{prop:canonicalHeight} they take the values $1,a,-b$ at $\iota^{-1}(\alpha)$. So these coefficients are the roots of the characteristic polynomial $f=t^3-t^2+at+b$ of $\iota^{-1}(\alpha)$. Expanding the product and using $r_1r_2=N$ and $r_1^3+r_2^3=N(\alpha+\overline\alpha)$ gives \[ 27f=\prod_{j=0}^2\bigl(3t-1-\zeta^{-j}r_1-\zeta^{j}r_2\bigr) =(3t-1)^3-3N(3t-1)-N(\alpha+\overline\alpha), \] which is the formula in the proposition. This is an analogue of Kummer theory. Since $H^1(\QQ,R^E_\QQ\GG_m)=H^1(E,\GG_m)=0$ by Shapiro's lemma and Hilbert's Theorem~90, the exact sequence $1\to C_3\to R^E_\QQ\GG_m\xrightarrow{\varphi}R^E_\QQ\GG_m\to1$ gives an isomorphism $E^\times/\varphi(E^\times)\cong H^1(\QQ,C_3)$, taking $\alpha$ to the class of the torsor $\varphi^{-1}(\alpha)$. For a field $F$ of characteristic not $3$, the cubing map gives $F^\times/(F^{\times})^3= H^1(F,\mu_3)$ in the same way. 
+
+\end{remarknode}
+
+\begin{proof}[Proof in Lean]
+
+\leanok
+
+The remark gives the argument, and the Lean proof follows it in three parts. First, with $\mathcal G_1$ identified with $R^E_\QQ\GG_m$ through $\chi_1$, the pullbacks $\iota^*\chi_1=\chi_1^2\chi_2^{-1}$ and $\iota^*\chi_2=\chi_2^2\chi_1^{-1}$ give $\iota\circ\pi=\varphi$ on points over every $\QQ$-algebra. Since $\iota$ is injective, $\varphi(z)=1$ exactly when $\pi(z)=\pi(1)$, and the fibers of $\pi$ over a field are the $C_3$-orbits, so $\ker\varphi=\ker\pi=C_3$ on points over integral domains. Over an algebraically closed field each fiber of $\varphi$ has three points, permuted simply transitively by $C_3$. Second, for a point $h$ of $\varphi^{-1}(\alpha)$ over a field containing $E$, the identities for $r_1,r_2$ and the decomposition $h=v_0'+r_1v_1'+r_2v_2'$ give the coefficients of $h$. Their elementary symmetric functions are $1,a,-b$, and expanding the product gives the formula for $f$. Applied to a lift of $\iota^{-1}(\alpha)$ over an algebraic closure of $E$, this computation proves the formula of Proposition~\ref{prop:cyclotomicParametrization} again, without using the computation in its proof. Third, $H^1(\QQ,C_3)$ is taken to be the continuous homomorphisms from the absolute Galois group of $\QQ$ to $C_3$; this is correct because the Galois action on $C_3$ is trivial. The class of $\alpha$ sends $\tau$ to the $c\in C_3$ with $\tau x=cx$ for the points $x$ of $\varphi^{-1}(\alpha)$. The resulting map on $E^\times/\varphi(E^\times)$ is injective by Galois descent, and surjective by Hilbert's Theorem~90 for a finite Galois extension containing $E$ together with an explicit form of Shapiro's lemma. The closing comparison with $F^\times/(F^\times)^3$ is an analogy and is not formalized.
 
 \end{proof}
 

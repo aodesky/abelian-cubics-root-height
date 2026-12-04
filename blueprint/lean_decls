@@ -58,6 +58,8 @@ CubicTargets.QuadraticCorrespondence.CyclotomicParametrizationConcrete.Claim
 Cubic.QuadraticCorrespondence.CyclotomicParametrizationAssembly.«prop:cyclotomicParametrization»
 CubicTargets.QuadraticCorrespondence.IntegralityConditions.Claim
 Cubic.QuadraticCorrespondence.IntegralityConditions.«eqn:integralityConditionsUsingCyclo»
+CubicTargets.QuadraticCorrespondence.KummerIsogeny.Claim
+Cubic.QuadraticCorrespondence.KummerIsogeny.«rem:kummerIsogeny»
 CubicTargets.PoissonSummation.HeightZetaFunctionFormula.Claim
 Cubic.PoissonSummation.«thm:heightZetaFunctionFormula2»
 CubicTargets.PoissonSummation.LocalIntegrality.Claim

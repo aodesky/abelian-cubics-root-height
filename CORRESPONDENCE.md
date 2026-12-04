@@ -38,8 +38,7 @@ Older results retained in the library are recorded under `historical_results`.
 They include the separate Galois-group note (formerly Appendix C), the affine
 model material now commented out in the manuscript, and the ellipse lattice
 estimate now written inline in Lemma 10. They are not counted as additional
-results of the current paper. The older Topacogullari interface is retained,
-but is not an assumption of the current main counting theorems.
+results of the current paper.
 
 The dependency graph includes the paper's results, literature inputs, and
 19 selected supporting lemmas shared by several proofs. It follows elaborated
