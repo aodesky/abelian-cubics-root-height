@@ -102,7 +102,6 @@ import Cubic.QuadraticCorrespondence.PolynomialWeights
 import Cubic.Counting.HeightMeanBound
 import Cubic.Counting.IrrPolys
 import Cubic.Counting.ExactFormula
-import Cubic.Counting.TopacogullariMeanValue
 import Cubic.Analysis.DoublePoleRectangle
 import Cubic.Analysis.MeanValueExtension
 import Cubic.Analysis.ZetaStripGrowth
@@ -187,6 +186,10 @@ import Cubic.QuadraticCorrespondence.CyclotomicTorusGalois
 import Cubic.QuadraticCorrespondence.RationalQuotientFunctor
 import Cubic.QuadraticCorrespondence.RationalCorrespondence
 import Cubic.QuadraticCorrespondence.CyclotomicParametrization
+import Cubic.QuadraticCorrespondence.KummerIsogeny
+import Cubic.QuadraticCorrespondence.KummerIsogenyMap
+import Cubic.QuadraticCorrespondence.KummerIsogenyFibres
+import Cubic.QuadraticCorrespondence.KummerIsogenyCohomology
 import Cubic.QuadraticCorrespondence.QuotientPolynomialFibres
 import Cubic.QuadraticCorrespondence.QuotientPolynomialMultiplicity
 import Cubic.QuadraticCorrespondence.QuotientPolynomialConverse
@@ -426,7 +429,6 @@ import Cubic.Counting.XiMeanValue
 import Cubic.AllGaloisCounts.AllGaloisCounts
 import Cubic.Analysis.GaussianMeanValue
 import Cubic.Counting.CriticalMeanSquare
-import Cubic.Counting.TopacogullariDyadic
 import Cubic.Counting.HeightCoefficientMeanValue
 import Cubic.Counting.TranslationClasses
 import Cubic.Counting.TraceDistribution

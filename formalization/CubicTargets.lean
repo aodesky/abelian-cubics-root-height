@@ -52,6 +52,7 @@ import CubicTargets.QuadraticCorrespondence.IntegralityConditions
 import CubicTargets.Counting.AutomaticallyNormal
 import CubicTargets.Counting.CubicImpliesNormalTarget
 import CubicTargets.QuadraticCorrespondence.CyclotomicParametrizationConcrete
+import CubicTargets.QuadraticCorrespondence.KummerIsogeny
 import CubicTargets.PoissonSummation.PoissonEulerIntegral
 import CubicTargets.Introduction.PolynomialWeights
 import CubicTargets.Introduction.SplitForm
@@ -61,7 +62,6 @@ import CubicTargets.AllGaloisCounts.AbelianCount
 import CubicTargets.Counting.HeightMeanBound
 import CubicTargets.Counting.IrrPolys
 import CubicTargets.Counting.ExactFormula
-import CubicTargets.Counting.TopacogullariSecondMoment
 import CubicTargets.Counting.HeightCoefficientSum
 import CubicTargets.Counting.Reducibles
 import CubicTargets.Counting.WeightedPolynomialCount
@@ -117,7 +117,6 @@ import CubicTargets.AllGaloisCounts.LinearFactorSlice
 import CubicTargets.Counting.NormalityCriterion
 import CubicTargets.PoissonSummation.HeightCoefficients
 import CubicTargets.Counting.XiMeanValue
-import CubicTargets.Counting.TopacogullariDyadic
 import CubicTargets.Counting.ChandrasekharanNarasimhanMeanSquare
 import CubicTargets.Counting.CriticalMeanSquare
 import CubicTargets.Counting.TranslationClasses
