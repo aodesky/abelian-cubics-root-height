@@ -67,6 +67,7 @@ def add_blueprint_navigation(document: str) -> str:
     document = document.replace('<head>', '<head>\n' + EARLY_THEME, 1)
     document = re.sub(r'<nav class="project-links".*?</nav>\n?', '', document, flags=re.S)
     document = re.sub(r'<link rel="stylesheet" href="../assets/project-nav.css[^"]*">\n?', '', document)
+    document = re.sub(r'<link rel="stylesheet" href="../assets/contents.css[^"]*">\n?', '', document)
     document = re.sub(r'<script src="../assets/theme.js[^"]*"></script>\n?', '', document)
     document = re.sub(r'<link[^>]+href="https://andrewodesky.com/res/favicon/[^"]+"[^>]*>\n?', '', document)
     document = re.sub(r'<link[^>]+href="../assets/theme.css[^"]*"[^>]*>\n?', '', document)
@@ -74,12 +75,45 @@ def add_blueprint_navigation(document: str) -> str:
     document = document.replace(
         '</head>',
         '<link rel="stylesheet" href="../assets/project-nav.css?v=polish-1">\n'
+        + '<link rel="stylesheet" href="../assets/contents.css?v=contents-1">\n'
         + '<link rel="stylesheet" href="../assets/theme.css?v=polish-1">\n'
         + '<script src="../assets/blueprint.js?v=polish-1" defer></script>\n'
         + '<link rel="icon" type="image/svg+xml" href="https://andrewodesky.com/res/favicon/favicon.svg">\n<link rel="icon" type="image/png" sizes="32x32" href="https://andrewodesky.com/res/favicon/favicon-32x32.png">\n<link rel="apple-touch-icon" href="https://andrewodesky.com/res/favicon/apple-touch-icon.png">\n'
         + theme_script_tag('../') + '\n</head>',
         1,
     )
+    document = document.replace('<body class="has-contents">\n', '<body>\n', 1)
     if '<body>\n' not in document:
         raise ValueError('Blueprint page body does not have the expected form')
-    return document.replace('<body>\n', '<body>\n' + project_navigation(current="blueprint"), 1)
+    return document.replace('<body>\n', '<body class="has-contents">\n'
+                            + project_navigation(current="blueprint"), 1)
+
+
+HOME_CONTENTS_START = '<!-- blueprint-contents:start -->'
+HOME_CONTENTS_END = '<!-- blueprint-contents:end -->'
+
+
+def blueprint_contents_for_home(blueprint_index: str) -> str:
+    """The blueprint's chapter list, with its links made relative to the site root."""
+    tocs = re.findall(r'<nav class="toc">.*?</nav>', blueprint_index, flags=re.S)
+    if len(tocs) != 1:
+        raise ValueError(f'Expected one table of contents in the blueprint index, found {len(tocs)}')
+
+    def prefix(match):
+        href = match[1]
+        if re.match(r'[a-z]+:|/|#|\.\./', href):
+            raise ValueError(f'Unexpected link in the blueprint contents: {href}')
+        return f'href="blueprint/{href}"'
+
+    return re.sub(r'href="([^"]*)"', prefix, tocs[0])
+
+
+def install_home_contents(home: str, contents: str) -> str:
+    """Replace the chapter list between the home page's contents markers."""
+    if home.count(HOME_CONTENTS_START) != 1 or home.count(HOME_CONTENTS_END) != 1:
+        raise ValueError('Home page must contain exactly one pair of blueprint contents markers')
+    start = home.index(HOME_CONTENTS_START) + len(HOME_CONTENTS_START)
+    end = home.index(HOME_CONTENTS_END)
+    if end < start:
+        raise ValueError('Home page contents markers are out of order')
+    return home[:start] + '\n' + contents + '\n' + home[end:]

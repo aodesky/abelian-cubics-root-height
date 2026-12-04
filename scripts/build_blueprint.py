@@ -16,7 +16,7 @@ import shutil
 import subprocess
 import tempfile
 
-from site_navigation import add_blueprint_navigation
+from site_navigation import add_blueprint_navigation, blueprint_contents_for_home, install_home_contents
 from blueprint_dependencies import check_project_sources, source_hashes
 
 
@@ -165,6 +165,9 @@ def main():
             shutil.copytree(path, destination, dirs_exist_ok=True)
         else:
             shutil.copyfile(path, destination)
+    home = ROOT / "index.html"
+    home.write_text(install_home_contents(
+        home.read_text(), blueprint_contents_for_home((BLUEPRINT / "index.html").read_text())))
     manifest = {
         "lean_source_revision": revision,
         "lean_toolchain": (LEAN / "lean-toolchain").read_text().strip(),

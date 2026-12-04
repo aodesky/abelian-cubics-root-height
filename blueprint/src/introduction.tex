@@ -1,8 +1,9 @@
 This blueprint accompanies the Lean formalization of
-\emph{On monic abelian cubic polynomials}, by Shubhrajit Bhattacharya and
-Andrew O'Desky. It follows our November 2026 revision, which extends the
-trace-one results of \href{https://arxiv.org/abs/2310.17831}{the arXiv version}
-to arbitrary trace.
+\emph{Counting monic abelian cubics by root height}, by Shubhrajit
+Bhattacharya and Andrew O'Desky. It follows our December 2026 revision, which
+extends the trace-one results of
+\href{https://arxiv.org/abs/2310.17831}{earlier arXiv versions} to arbitrary
+trace.
 
 The paper's labelled statements appear below. Each has links to its
 Lean statement and proof, followed by a short explanation of the argument.
@@ -11,8 +12,13 @@ source identify the corresponding results in the paper.
 
 Our proof uses Poisson summation and the critical-line
 mean-square estimate of Chandrasekharan and Narasimhan. Both are explicit
-hypotheses in Lean. The comparison with Santens's theorem and the alternative
-ideal count use the additional inputs listed in the last chapter.
+hypotheses in Lean. Two more literature results are assumed, each only by one
+side result, and none of the main theorems uses them. Santens's integral-point
+theorem is used in the chapter comparing with Santens, which checks that it
+gives the same leading term as our integral-point count. K\"uhleitner and
+Nowak's count of ideals with cube norm is used in the introduction's remark on
+a shorter proof of the integral-point and trace-one counts. Their exact
+statements are in the last chapter.
 
 For the strip estimate, Lean uses the residue theorem in place of
 Titchmarsh's result. For the coefficient sum, it uses Perron's formula and

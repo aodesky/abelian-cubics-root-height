@@ -1,0 +1,40 @@
+/* The Contents panel shared by the home page and the blueprint pages.
+   assets/blueprint.js adds the toggle button and the narrow-screen backdrop. */
+:root { --bp-panel: #f2f2f2; --bp-hover: #e6e6e6; }
+:root[data-theme="dark"] { --bp-panel: #1d2126; --bp-hover: #262c33; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) { --bp-panel: #1d2126; --bp-hover: #262c33; }
+}
+
+/* The top bar stays fixed; the panel and the page scroll separately below it. */
+body.has-contents { height: 100vh; height: 100dvh; margin: 0; display: flex; flex-direction: column; overflow: hidden; }
+body.has-contents > .project-links { position: relative; z-index: 60; }
+div.wrapper { display: flex; flex: 1 1 auto; min-height: 0; position: relative; overflow: hidden; }
+
+nav.toc { width: 250px; max-width: 250px; flex: 0 0 250px; flex-direction: column; overflow-x: hidden; overflow-y: auto; box-sizing: border-box; margin: 0; padding: 16px 10px; border-right: 1px solid var(--project-rule); background: var(--project-bg); color: var(--project-text); }
+nav.toc[hidden] { display: none !important; }
+nav.toc:not([hidden]) { display: flex; }
+nav.toc ul { min-width: 0; width: 100%; margin: 0; padding: 0; list-style: none; }
+nav.toc ul li { display: flex; flex-wrap: wrap; align-items: center; min-width: 0; margin: 0; font-weight: 400; background: var(--project-bg); color: var(--project-text); }
+nav.toc ul a { display: block; flex: 1 1 auto; max-width: 100%; padding: 8px 10px; font: 400 .86rem/1.45 var(--project-font); border-radius: 6px; color: var(--project-link); text-decoration: none; }
+nav.toc ul a:hover { background: var(--bp-hover); text-decoration: none; }
+nav.toc .toc_ref { margin-right: .25rem; color: var(--project-muted); }
+nav.toc .toc_entry { font: inherit; }
+nav.toc li.current > a { background: var(--bp-panel); color: var(--project-text); font-weight: 500; }
+nav.toc .sub-toc-1 a { padding-left: 20px; font-size: .82rem; }
+nav.toc .sub-toc-2 a { padding-left: 28px; font-size: .82rem; }
+nav.toc span.expand-toc { font-size: .7rem; padding: 4px; width: 20px; min-height: 24px; height: auto; color: var(--project-muted); }
+
+.sidebar-toggle { display: inline-flex; align-items: center; flex: 0 0 auto; gap: 6px; padding: 5px 7px; border: 1px solid transparent; border-radius: 6px; background: transparent; color: var(--project-muted); font: inherit; cursor: pointer; }
+.sidebar-toggle svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 1.7; }
+.sidebar-toggle:hover { background: var(--bp-panel); color: var(--project-text); }
+.sidebar-toggle:focus-visible { outline: 2px solid var(--project-link); outline-offset: 2px; }
+.sidebar-backdrop { display: none; }
+
+@media (max-width: 900px) {
+  nav.toc:not([hidden]) { position: absolute; inset: 0 auto 0 0; z-index: 40; width: min(280px, 85vw); max-width: none; box-shadow: 4px 0 20px rgba(0,0,0,.12); }
+  .sidebar-backdrop:not([hidden]) { display: block; position: absolute; inset: 0; z-index: 30; padding: 0; border: 0; background: rgba(0,0,0,.25); }
+}
+@media (max-width: 600px) {
+  .project-links .sidebar-toggle span { display: none; }
+}
